@@ -88,9 +88,10 @@ INSERT INTO `page`
 
 by
 ```
-INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_counter, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) 
+INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) 
 ```
 
+We specified explicitly fields to be imported from the table `page`.
 See [MediaWiki/Manual:page table](https://www.mediawiki.org/wiki/Manual:Page_table).
 
 ### revision.sql ###
