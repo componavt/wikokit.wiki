@@ -98,4 +98,4 @@ Check that you have the latest versions of the libs:
   * [Setup NetBeans environment for parsing](Setup NetBeans for parsing)
 
 # Next step #
-  * [JNLPandJavaWebStart](JNLP and Java WebStart) How to create wiwordik-XX.jar and wiwordik-XX.jnlp files.
+  * [JNLP and Java WebStart](JNLP and Java WebStart) How to create wiwordik-XX.jar and wiwordik-XX.jnlp files.
