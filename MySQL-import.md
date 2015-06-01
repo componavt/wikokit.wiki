@@ -100,7 +100,7 @@ Outdated field `page_counter` of the table `page` added temporarily, then delete
 ```
 mysql$ ALTER TABLE page ADD page_counter bigint(20) unsigned after page_restrictions;
 mysql$ SOURCE /temp/page.sql
-mysql$ ALTER TABLE page DROP COLUMN page_counter,
+mysql$ ALTER TABLE page DROP COLUMN page_counter;
 ```
 
 See [MediaWiki/Manual:page table](https://www.mediawiki.org/wiki/Manual:Page_table).
