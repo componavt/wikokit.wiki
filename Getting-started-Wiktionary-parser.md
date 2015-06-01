@@ -7,7 +7,7 @@ This guide helps you convert the database of Wiktionary into the machine-readabl
 A step-by-step guide to launching your Wiktionary parser:
   * Download the latest [Wiktionary dump](http://download.wikimedia.org/backup-index.html) (...-pages-articles.xml.bz2, ...-pagelinks.sql.gz and ...-categorylinks.sql.gz)
   * [Import Wiktionary database into local MySQL database](MySQL import)
-  * [Load empty Wiktionary parsed database into MySQL](File_wikt_parsed_empty_sql.md)
+  * [Load empty Wiktionary parsed database into MySQL](File wikt_parsed_empty_sql)
   * [Setup NetBeans environment for parsing](SetupNetBeansForParsing.md)
   * [Convert the Wiktionary parsed database (MySQL) into SQLite file](SQLite.md)
   * [Create wiwordik-XX.jar and wiwordik-XX.jnlp files](JNLPandJavaWebStart.md)
