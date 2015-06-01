@@ -53,7 +53,7 @@ javaws -viewer # Run Offline: wiwordik-ru_test
 
 # English Wiktionary #
 
-Now .jar file with the compressed SQLite database of the English Wiktionary can not be uploaded to the Google Code, since the file has size about 350 MBytes, but Google Code has a constraint - maximum file 200 MByte. You can vote to "Support huge downloads" http://code.google.com/p/support/issues/detail?id=3148&colspec=ID%20Type%20Status%20Milestone%20Priority%20Stars%20Owner%20Summary
+_Outdated_: Now .jar file with the compressed SQLite database of the English Wiktionary can not be uploaded to the _Google Code_, since the file has size about 350 MBytes, but Google Code has a constraint - maximum file 200 MByte (_outdated_).
 
 So, at this moment You can play via webstart only with the database of Russian Wiktionary (size of compressed SQLite is 75 MBytes only).
 
