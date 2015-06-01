@@ -13,7 +13,7 @@ public final static String ENWIKT_PARSED_DB = "enwikt20100824_parsed?useUnicode=
 
 # PageTableAll.java #
 
-Check the file [PageTableAll.java](http://code.google.com/p/wikokit/source/browse/trunk/wikt_parser/src/wikt/parser/PageTableAll.java).
+Check the file [PageTableAll.java](https://github.com/componavt/wikokit/blob/master/wikt_parser/src/wikt/parser/PageTableAll.java).
 
 This line:
 ```
