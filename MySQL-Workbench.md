@@ -20,4 +20,4 @@ Vim hacks:
 ```
 
 # See also #
-  * [File\_wikt\_parsed\_empty\_sql](File_wikt_parsed_empty_sql.md)
+  * [File\_wikt\_parsed\_empty\_sql](File wikt_parsed_empty_sql)
