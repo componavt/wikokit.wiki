@@ -4,4 +4,4 @@ This wiki is the main source of documentation for **developers** working with (o
 
 # Quick navigation
 
-[[Getting started Wiktionary parser]] -- how to convert the database of Wiktionary into the machine-readable format (parsed Wiktionary)
+[[Getting started Wiktionary parser]] - how to convert the database of Wiktionary into the machine-readable format (parsed Wiktionary)
