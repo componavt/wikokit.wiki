@@ -83,17 +83,26 @@ Note: The lines with "SOURCE" might not work. The database needs to be initializ
 
 If you got the error: `Column count doesn't match value count at row 1` in INSERT, then
 
-Replace all (open `page.sql` in a text editor)
+in order to specify explicitly fields to be imported from the table `page`,
+replace all (open `page.sql` in a text editor)
 ```
 INSERT INTO `page`
 ```
 
 by
 ```
-INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) 
+INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_counter, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) 
+mysql> ALTER TABLE page ADD page_counter bigint(20) unsigned after page_restrictions;
 ```
 
-We specified explicitly fields to be imported from the table `page`.
+Outdated field `page_counter` of the table `page` added temporarily, then deleted:
+
+```
+mysql$ ALTER TABLE page ADD page_counter bigint(20) unsigned after page_restrictions;
+mysql$ SOURCE /temp/page.sql
+mysql$ ALTER TABLE page DROP COLUMN page_counter,
+```
+
 See [MediaWiki/Manual:page table](https://www.mediawiki.org/wiki/Manual:Page_table).
 
 ### revision.sql ###
