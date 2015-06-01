@@ -52,7 +52,7 @@ ALTER TABLE `relation` DROP INDEX `idx_software_key` ,
 ADD INDEX `idx_software_key` ( `software_key` ( 3 ) );
 
 # See also #
-  * [MySQLWorkbench](MySQLWorkbench.md) - How to create empty SQL file for the Wiktionary parsed database.
+  * [MySQLWorkbench](MySQL Workbench) - How to create empty SQL file for the Wiktionary parsed database.
 
 # Previous step #
   * [Import Wiktionary database into local MySQL database](MySQL import)
