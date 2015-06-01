@@ -77,6 +77,8 @@ mysql$ SOURCE /temp/text.sql
 mysql$ SOURCE /temp/revision.sql 
 ```
 
+Note: The lines with "SOURCE" might not work. The database needs to be initialized with the correct tables. The way to do this is to install the Mediawiki software before doing the import.
+
 ### page.sql ###
 
 If you got the error: `Column count doesn't match value count at row 1` in INSERT, then
