@@ -1,5 +1,7 @@
 # Introduction #
 
+How-to import Wiktionary database into local MySQL database. 
+
 # MediaWiki #
 
 Read WAMP tutorials:
