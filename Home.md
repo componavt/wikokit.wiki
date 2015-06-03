@@ -9,3 +9,5 @@ This wiki is the main source of documentation for **developers** working with (o
 [[File wikt_parsed_empty_sql]] - how to create, edit and load empty Wiktionary parsed database into MySQL (./wikt_parser/doc).
 
 [[Setup NetBeans for parsing]] - setup NetBeans environment for parsing, run parser.
+
+[[MySQL import]] - how to import Wiktionary database into local MySQL database. 
