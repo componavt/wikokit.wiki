@@ -1,6 +1,6 @@
 # Introduction #
 
-How-to import Wiktionary database into local MySQL database. 
+How to import Wiktionary database into local MySQL database. 
 
 # MediaWiki #
 
