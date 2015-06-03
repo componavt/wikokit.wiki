@@ -11,3 +11,7 @@ This wiki is the main source of documentation for **developers** working with (o
 [[Setup NetBeans for parsing]] - setup NetBeans environment for parsing, run parser.
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
+
+
+
+[[Todo list]] - list of improvements and modifications to be done.
