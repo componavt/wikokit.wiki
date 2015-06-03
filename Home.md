@@ -15,3 +15,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 
 [[Todo list]] - list of improvements and modifications to be done.
+
+# [magnetowordik](https://market.android.com/details?id=wordik.magneto)
+
+[[File mean_semrel_empty_sql]] - how to create, edit and load empty wikt_sem_rel Wiktionary parsed database with meaning and semantic relations into MySQL (wikt_parser/doc/parsed/mean_semrel/).
