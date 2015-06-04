@@ -4,6 +4,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 # Quick navigation
 
+## Setup
 [[Getting started Wiktionary parser]] - how to convert the database of Wiktionary into the machine-readable format (parsed Wiktionary)
 
 [[File wikt_parsed_empty_sql]] - how to create, edit and load empty Wiktionary parsed database into MySQL (./wikt_parser/doc).
@@ -12,9 +13,13 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
+[[Todo list]] - list of improvements and modifications to be done.
+
+## Queries
+
 [[MRDQuote]] - quote table (and tables related to quotations) in machine-readable dictionary. SPARQL and SQL queries to work with quotes.
 
-[[Todo list]] - list of improvements and modifications to be done.
+[[SQL examples]] - how to extract some information from the parsed Wiktionary database. SQL query examples.
 
 # Done
 
