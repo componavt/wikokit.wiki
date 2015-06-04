@@ -91,4 +91,4 @@ Todo:
   * To build the tree of context labels (dependencies or inclusions). E.g. {{религ.}} label is a hyperonym of  {{ислам.}} label.
 
 # See also #
-  * [MRDQuotation](MRDQuotation)
+  * [MRDQuote](MRDQuote)
