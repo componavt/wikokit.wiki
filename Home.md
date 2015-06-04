@@ -17,9 +17,9 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Queries
 
-[[MRDQuote]] - quote table (and tables related to quotations) in machine-readable dictionary. SPARQL and SQL queries to work with quotes.
-
 [[SQL examples]] - how to extract some information from the parsed Wiktionary database. SQL query examples.
+
+[[MRDQuote]] - quote table (and tables related to quotations) in machine-readable dictionary. SPARQL and SQL queries to work with quotes.
 
 # Done
 
