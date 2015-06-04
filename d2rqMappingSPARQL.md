@@ -339,4 +339,4 @@ WHERE {
   * How to track and stop very long queries?
 
 # See also #
-  * [SQLExamples](SQLExamples.md)
+  * [SQL examples](SQL examples)
