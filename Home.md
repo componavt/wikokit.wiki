@@ -21,6 +21,8 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MRDQuote]] - quote table (and tables related to quotations) in machine-readable dictionary. SPARQL and SQL queries to work with quotes.
 
+[[d2rqMappingSPARQL]] - how to map Wiktionary parsed database (MySQL) to RDF database by D2RQ.
+
 # Done
 
 [[Context labels workplan]] - coordination of work devoted to an extraction of [Context Labels](http://en.wiktionary.org/wiki/Category:Context_labels) from English Wiktionary and Russian Wiktionary (in Russian)
