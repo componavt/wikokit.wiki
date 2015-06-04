@@ -9,7 +9,7 @@ Queries below will be trivial, obvious, clear and easily understood :) if you pr
 
 It's given an english word, e.g. [transient](http://en.wiktionary.org/wiki/transient). The aim is to get all the definitions.
 
-It could be concluded (from the figure with tables and relations of the Wiktionary parsed database, see [File\_wikt\_parsed\_empty\_sql](File_wikt_parsed_empty_sql.md)) that the following sequence of tables should be used: `page` -> `lang_pos` -> `meaning` -> `wiki_text`.
+It could be concluded (from the figure with tables and relations of the Wiktionary parsed database, see [File wikt_parsed_empty_sql](File wikt_parsed_empty_sql)) that the following sequence of tables should be used: `page` -> `lang_pos` -> `meaning` -> `wiki_text`.
 
 1. Table `page`.
 
@@ -356,6 +356,6 @@ E.g. The result of this query contains the symbol [http://en.wiktionary.org/wiki
 
 
 # See also #
-  * [GettingStartedWiktionaryParser](GettingStartedWiktionaryParser.md)
-  * [d2rqMappingSPARQL](d2rqMappingSPARQL.md)
-  * [MRDQuote](MRDQuote#SQL_queries.md)
+  * [Getting started Wiktionary parser](Getting started Wiktionary parser)
+  * [d2rqMappingSPARQL](d2rqMappingSPARQL)
+  * [MRDQuote](MRDQuote#sql-queries)
