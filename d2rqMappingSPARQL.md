@@ -1,6 +1,6 @@
 # Introduction #
 
-[D2RQ](http://www4.wiwiss.fu-berlin.de/bizer/d2rq/) platform enables applications to access a RDF-view on a non-RDF database via the SPARQL Protocol.
+This guide helps you map Wiktionary parsed database (MySQL) to RDF database by D2RQ. [D2RQ](http://www4.wiwiss.fu-berlin.de/bizer/d2rq/) platform enables applications to access a RDF-view on a non-RDF database via the SPARQL Protocol.
 
 # Setup #
 
