@@ -13,8 +13,6 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
-[[Todo list]] - list of improvements and modifications to be done.
-
 ## Queries
 
 [[SQL examples]] - how to extract some information from the parsed Wiktionary database. SQL query examples.
@@ -23,10 +21,16 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[d2rqMappingSPARQL]] - how to map Wiktionary parsed database (MySQL) to RDF database by D2RQ.
 
-# Done
+## Developer
+
+[[One more Wiktionary]] - how to parse one more Wiktionary language edition.
+
+[[Todo list]] - list of improvements and modifications to be done.
+
+### Done
 
 [[Context labels workplan]] - coordination of work devoted to an extraction of [Context Labels](http://en.wiktionary.org/wiki/Category:Context_labels) from English Wiktionary and Russian Wiktionary (in Russian)
 
-# [magnetowordik](https://market.android.com/details?id=wordik.magneto)
+## [magnetowordik](https://market.android.com/details?id=wordik.magneto)
 
 [[File mean_semrel_empty_sql]] - how to create, edit and load empty wikt_sem_rel Wiktionary parsed database with meaning and semantic relations into MySQL (wikt_parser/doc/parsed/mean_semrel/).
