@@ -12,10 +12,13 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
-
 [[MRDQuote]] - quote table (and tables related to quotations) in machine-readable dictionary. SPARQL and SQL queries to work with quotes.
 
 [[Todo list]] - list of improvements and modifications to be done.
+
+# Done
+
+[[Context labels workplan]] - list of tasks related to context labels (in Russian)
 
 # [magnetowordik](https://market.android.com/details?id=wordik.magneto)
 
