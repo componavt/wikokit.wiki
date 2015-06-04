@@ -18,7 +18,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 # Done
 
-[[Context labels workplan]] - list of tasks related to context labels (in Russian)
+[[Context labels workplan]] - coordination of work devoted to an extraction of [Context Labels](http://en.wiktionary.org/wiki/Category:Context_labels) from English Wiktionary and Russian Wiktionary (in Russian)
 
 # [magnetowordik](https://market.android.com/details?id=wordik.magneto)
 
