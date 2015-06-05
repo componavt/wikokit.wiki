@@ -5,6 +5,13 @@ Download the parsed Wiktionary database from this site, e.g. `enwikt20XXXX_parse
 Queries below will be trivial, obvious, clear and easily understood :) if you print and meditate on the figure "the structure (tables and relations) of the Wiktionary parsed database" (see [File wikt_parsed_empty_sql](File wikt_parsed_empty_sql)).
 
 # SQL query examples #
+
+Get all Russian words from Russian Wiktionary or all English words from English Wiktionary:
+
+```
+mysql> SELECT page_title FROM `ruwikt20140904_parsed`.`index_native` INTO OUTFILE 'C:/temp/result.csv';
+```
+
 ## From page to definitions ##
 
 It's given an english word, e.g. [transient](http://en.wiktionary.org/wiki/transient). The aim is to get all the definitions.
