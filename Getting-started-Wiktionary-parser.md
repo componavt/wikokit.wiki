@@ -16,4 +16,4 @@ Optional:
 
 # See also #
   * [SQL examples](SQL examples)
-  * [Wordlist for each language  (tables index_native, index_en, etc.](Wordlist for each language  (tables index_native index_de etc)
+  * [Index wordlist for each language  (tables index_native, index_de, index_fr, etc.](Index wordlist index_native)
