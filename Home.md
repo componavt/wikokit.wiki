@@ -5,9 +5,9 @@ This wiki is the main source of documentation for **developers** working with (o
 # Quick navigation
 
 ## Setup
-<span style="color:red">*</span>[[Getting started Wiktionary parser]] - how to convert the database of Wiktionary into the machine-readable format (parsed Wiktionary)
+★[[Getting started Wiktionary parser]] - how to convert the database of Wiktionary into the machine-readable format (parsed Wiktionary)
 
-[[File wikt_parsed_empty_sql]] - how to create, edit and load empty Wiktionary parsed database into MySQL (./wikt_parser/doc).
+★[[File wikt_parsed_empty_sql]] - how to create, edit and load empty Wiktionary parsed database into MySQL (./wikt_parser/doc).
 
 [[Setup NetBeans for parsing]] - setup NetBeans environment for parsing, run parser.
 
@@ -21,13 +21,13 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Database
 
-[[Encoding]] - how to correctly setup database encoding, about character encoding.
+★[[Encoding]] - how to correctly setup database encoding, about character encoding.
 
 [Index wordlist, index_native](Index wordlist index_native) - index wordlist for each language  (tables index_native, index_de, index_fr, etc.)
 
 ## Queries
 
-[[SQL examples]] - how to extract some information from the parsed Wiktionary database. SQL query examples.
+★[[SQL examples]] - how to extract some information from the parsed Wiktionary database. SQL query examples.
 
 [[MRDQuote]] - quote table (and tables related to quotations) in machine-readable dictionary. SPARQL and SQL queries to work with quotes.
 
@@ -35,7 +35,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Developer
 
-[[One more Wiktionary]] - how to parse one more Wiktionary language edition.
+★[[One more Wiktionary]] - how to parse one more Wiktionary language edition.
 
 [[JUnit]] - unit test requirements.
 
