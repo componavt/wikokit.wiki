@@ -13,6 +13,12 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
+## Advanced setup
+
+[[MySQL Workbench]] - how to create the empty SQL-file for the Wiktionary parsed database
+
+[[SQLite]] - how to convert the Wiktionary parsed database (MySQL) into SQLite-file
+
 ## Database
 
 [[Encoding]] - how to correctly setup database encoding, about character encoding.
@@ -36,8 +42,6 @@ This wiki is the main source of documentation for **developers** working with (o
 ### Done
 
 [[Context labels workplan]] - coordination of work devoted to an extraction of [Context Labels](http://en.wiktionary.org/wiki/Category:Context_labels) from English Wiktionary and Russian Wiktionary (in Russian)
-
-[[SQLite]] - how to convert the Wiktionary parsed database (MySQL) into SQLite file.
 
 ## [magnetowordik](https://market.android.com/details?id=wordik.magneto)
 
