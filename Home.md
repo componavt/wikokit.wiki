@@ -37,6 +37,8 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[One more Wiktionary]] - how to parse one more Wiktionary language edition.
 
+[[JUnit]] - unit test requirements.
+
 [[Todo list]] - list of improvements and modifications to be done.
 
 ### Done
