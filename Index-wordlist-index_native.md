@@ -60,7 +60,7 @@ ENGINE = InnoDB
 COMMENT = 'words (without articles) in native language';
 ```
 
-# Cases #
+# Cases and examples #
 
 There are four cases of parsing Wiktionary article. The following INSERT statements should be executed.
 
