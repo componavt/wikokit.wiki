@@ -92,14 +92,5 @@ Since a non-default encoding was chosen (during the creation of a database in or
 It was created a database with encoding "cp1252 West European (latin1)".
 Then the dump file with encoding "Western (ISO Latin 1)" was imported to the MySQL database.
 
-# Notes #
-## SQLite database ##
-
-If you prefer work with SQLite instead of MySQL, then install `wiwordik` application via Java Web Start.
-
-After installation you can find the parsed Wiktionary database in
-SQLite format on your computer in the folder:
-C:\Documents and Settings\YOUR USER NAME\.wiwordik\
-
 # Links #
   * Markus Bertheau. [MySQL and UTF-8 — no more question marks!](http://www.bluetwanger.de/blog/2006/11/20/mysql-and-utf-8-no-more-question-marks/)
