@@ -13,7 +13,11 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
+## Database
+
 [[Encoding]] - how to correctly setup database encoding, about character encoding.
+
+[Index wordlist, index_native](Index wordlist index_native) - index wordlist for each language  (tables index_native, index_de, index_fr, etc.)
 
 ## Queries
 
