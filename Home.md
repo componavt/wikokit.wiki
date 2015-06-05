@@ -33,6 +33,8 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[Context labels workplan]] - coordination of work devoted to an extraction of [Context Labels](http://en.wiktionary.org/wiki/Category:Context_labels) from English Wiktionary and Russian Wiktionary (in Russian)
 
+[[SQLite]] - how to convert the Wiktionary parsed database (MySQL) into SQLite file.
+
 ## [magnetowordik](https://market.android.com/details?id=wordik.magneto)
 
 [[File mean_semrel_empty_sql]] - how to create, edit and load empty wikt_sem_rel Wiktionary parsed database with meaning and semantic relations into MySQL (wikt_parser/doc/parsed/mean_semrel/).
