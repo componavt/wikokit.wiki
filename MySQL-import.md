@@ -144,7 +144,7 @@ mysql$ ALTER TABLE revision ADD COLUMN rev_sha1 VARBINARY(32) NULL AFTER rev_del
 
 I do not recommend "SOURCE pagelinks.sql;SOURCE categorylinks.sql;" for very big Wikipedias, e.g. English Wikipedia, see description here [Synarcher](http://synarcher.sourceforge.net/#install_linux) (read text after "Tables pagelinks and categorylinks require special attention...").
 
-### mysqldump ### 
+### mysqldump ###
 
 The result database is ready. It could be used as a source for the Wiktionary parser. Let's dump it into file (just in case):
 
