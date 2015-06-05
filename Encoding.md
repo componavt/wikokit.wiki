@@ -13,7 +13,7 @@ mysql$ USE enwikt20100824_parsed
 mysql$ SOURCE path_to_file.sql
 ```
 
-See, e.g.: [File\_wikt\_parsed\_empty\_sql](http://code.google.com/p/wikokit/wiki/File_wikt_parsed_empty_sql)
+See, e.g.: [File wikt_parsed_empty_sql](File wikt_parsed_empty_sql)
 
 My connection parameters (from Java source code):
 ```
