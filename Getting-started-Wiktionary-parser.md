@@ -8,13 +8,12 @@ A step-by-step guide to launching your Wiktionary parser:
   * Download the latest [Wiktionary dump](http://download.wikimedia.org/backup-index.html) (...-pages-articles.xml.bz2, ...-pagelinks.sql.gz and ...-categorylinks.sql.gz)
   * [Import Wiktionary database into local MySQL database](MySQL import)
   * [Load empty Wiktionary parsed database into MySQL](File wikt_parsed_empty_sql)
-  * [Setup NetBeans environment for parsing](SetupNetBeansForParsing.md)
-  * [Convert the Wiktionary parsed database (MySQL) into SQLite file](SQLite.md)
-  * [Create wiwordik-XX.jar and wiwordik-XX.jnlp files](JNLPandJavaWebStart.md)
-  * ...
+  * [Setup NetBeans environment for parsing](Setup NetBeans for parsing)
+
+Optional:
+  * [Convert the Wiktionary parsed database (MySQL) into SQLite file](SQLite)
+  * [Create wiwordik-XX.jar and wiwordik-XX.jnlp files](JNLP and Java WebStart)
 
 # See also #
-  * [SQLExamples](SQLExamples.md)
-  * [Database\_statistics](Database_statistics.md)
-  * [SQLWiktParsedPhantasmagoria](SQLWiktParsedPhantasmagoria.md)
-  * [Wordlist for each language    Database tables e.g. index_en](Wordlist_for_each_language___Database_tables_e_g__index_en)
+  * [SQL examples](SQL examples)
+  * [Wordlist for each language  (tables index_native, index_en, etc.](Wordlist for each language  (tables index_native index_de etc)
