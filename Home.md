@@ -13,6 +13,8 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
+[[Encoding]] - how to correctly setup database encoding, about character encoding.
+
 ## Queries
 
 [[SQL examples]] - how to extract some information from the parsed Wiktionary database. SQL query examples.
