@@ -11,6 +11,7 @@ A step-by-step guide to launching your Wiktionary parser:
   * [Setup NetBeans environment for parsing](Setup NetBeans for parsing)
 
 Optional:
+  * [[MySQL Workbench]] - how to create the empty SQL-file for the Wiktionary parsed database
   * [[SQLite]] - convert the Wiktionary parsed database (MySQL) into SQLite file
   * [[JNLP and Java WebStart]] - create wiwordik-XX.jar and wiwordik-XX.jnlp files
 
