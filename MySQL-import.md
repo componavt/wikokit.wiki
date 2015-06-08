@@ -94,10 +94,9 @@ INSERT INTO `page`
 by
 ```
 INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_counter, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) 
-mysql> ALTER TABLE page ADD page_counter bigint(20) unsigned after page_restrictions;
 ```
 
-Outdated field `page_counter` of the table `page` added temporarily, then deleted:
+Outdated field `page_counter` of the table `page` should be added temporarily, then deleted:
 
 ```
 mysql$ ALTER TABLE page ADD page_counter bigint(20) unsigned after page_restrictions;
