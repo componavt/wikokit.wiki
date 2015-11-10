@@ -159,7 +159,7 @@ mysql>FLUSH PRIVILEGES;
 ```
 
 # Next step #
-  * [Load empty Wiktionary parsed database into MySQL](File wikt_parsed_empty_sql.md)
+  * [[File wikt_parsed_empty_sql]] - load empty Wiktionary parsed database into MySQL
 
 # See also #
   * [categorylinks](categorylinks.md)
