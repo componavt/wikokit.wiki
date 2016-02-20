@@ -12,7 +12,9 @@ Download [MediaWiki](http://www.mediawiki.org/wiki/MediaWiki). Unzip it, e.g. to
 ```
 D:\all\inetpub\mediawiki-1.16.0.enwikt.20100824 
 ```
-Open file `httpd.conf`
+Ubuntu: [Setting up virtual host](http://askubuntu.com/questions/128658/setting-up-virtual-host).
+
+Windows: Open file `httpd.conf`
 ```
 gvim "C:\w\Apache Software Foundation\Apache2.2\conf\httpd.conf" 
 ```
