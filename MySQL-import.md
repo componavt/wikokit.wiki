@@ -42,7 +42,7 @@ Add the line: `$wgCapitalLinks=false;` at the end of file `LocalSettings.php`.
 
 
 ### Optimize LAMP ###
-(Optimizing and Fine-Tuning Your LAMP Server)[http://blog.udacity.com/2015/03/optimizing-fine-tuning-lamp-server.html]
+[Optimizing and Fine-Tuning Your LAMP Server](http://blog.udacity.com/2015/03/optimizing-fine-tuning-lamp-server.html)
 ```
 sudo apt-get install mysqltuner
 ```
