@@ -40,6 +40,13 @@ Add the following text to `httpd.conf`:
 
 Add the line: `$wgCapitalLinks=false;` at the end of file `LocalSettings.php`.
 
+
+### Optimize LAMP ###
+(Optimizing and Fine-Tuning Your LAMP Server)[http://blog.udacity.com/2015/03/optimizing-fine-tuning-lamp-server.html]
+```
+sudo apt-get install mysqltuner
+```
+
 # Xml2sql #
 Fast upload dump file (e.g. `enwiktionary-20100824-pages-articles.xml`) to MySQL.
 
