@@ -20,6 +20,10 @@ Save it to "common_wiki_jdbc" project:
 wikokit/common_wiki_jdbc/lib/mysql-connector-java-5.1.XX-bin.jar
 ```
 
+Update files with _mysql-connector-java-5.1.XX-bin.jar_:
+  * wikokit/common_wiki_jdbc/nbproject/project.properties
+  * wikokit/wikt_parser/nbproject/project.properties
+
 # PageTableAll.java #
 
 Check the file [PageTableAll.java](https://github.com/componavt/wikokit/blob/master/wikt_parser/src/wikt/parser/PageTableAll.java).
