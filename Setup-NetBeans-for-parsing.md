@@ -11,6 +11,15 @@ public final static String ENWIKT_DB = "enwikt20100824?useUnicode=false&characte
 public final static String ENWIKT_PARSED_DB = "enwikt20100824_parsed?useUnicode=false&characterEncoding=ISO8859_1&autoReconnect=true&useUnbufferedInput=false";
 ```
 
+# mysql-connector-java #
+
+Download latest [Connector/J](https://dev.mysql.com/downloads/connector/j/).
+
+Save it to "common_wiki_jdbc" project:
+```
+wikokit/common_wiki_jdbc/lib/mysql-connector-java-5.1.XX-bin.jar
+```
+
 # PageTableAll.java #
 
 Check the file [PageTableAll.java](https://github.com/componavt/wikokit/blob/master/wikt_parser/src/wikt/parser/PageTableAll.java).
