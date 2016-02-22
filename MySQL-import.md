@@ -133,6 +133,11 @@ by
 INSERT INTO `revision` (rev_id, rev_page, rev_text_id, rev_comment, rev_user, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)
 ```
 
+use **sed** for this replacement:
+```
+sed -i 's/INSERT INTO `revision`/INSERT INTO `revision` (rev_id, rev_page, rev_text_id, rev_comment, rev_user, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)/g' revision.sql
+```
+
 
 #### old ####
 If there are the errors (due to `SOURCE revision.sql`):
