@@ -162,9 +162,11 @@ I do not recommend "SOURCE pagelinks.sql;SOURCE categorylinks.sql;" for very big
 
 ### mysqldump ###
 
-The result database is ready. It could be used as a source for the Wiktionary parser. Let's dump it into file (just in case):
+The result database is ready. It could be used as a source for the Wiktionary parser. Let's dump it into file (just in case) and compress it:
 
   * mysqldump --opt -u root -p --compatible=ansi --default-character-set=binary enwikt20100824 > enwikt20100824.sql
+  * bzip2 enwikt20100824.sql
+  * gzip enwikt20100824.sql.bz2
 
 ### Grant privilegies ###
 Add the user (e.g. 'javawiki') to MySQL database. Grant privileges at database levels (e.g. 'ruwiki' database). Open MySQL command-line and run commands:
