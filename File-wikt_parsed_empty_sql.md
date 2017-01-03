@@ -38,7 +38,7 @@ mysql$ SHOW GRANTS FOR javawiki;
 
 # Machine-readable database schema #
 
-The structure (tables and relations) of the Wiktionary parsed database (database layout):
+The structure (tables and relations) of the Wiktionary parsed database (database layout, see the file [wikt_parsed_empty_with_foreign_keys.png](https://github.com/componavt/wikokit/master/wikt_parser/doc/screenshots/wikt_parsed_empty_with_foreign_keys.png)):
 
 ![Wiktionary parsed database](https://raw.githubusercontent.com/componavt/wikokit/master/wikt_parser/doc/screenshots/wikt_parsed_empty_with_foreign_keys.png)
 
