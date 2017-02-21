@@ -34,6 +34,7 @@ Add the following text to `httpd.conf`:
   * Restart Apache.
   * Open in browser [http://localhost/mw-config/index.php](http://localhost/mw-config/index.php).
   * Set up the wiki:
+    * sudo apt-get install php7.0-intl # Ubuntu case
     * select database name, e.g. `enwikt20100824`.
     * select storage engine: `InnoDB` <s><code>MyISAM</code></s>.
     * select database character set: `Binary`.
