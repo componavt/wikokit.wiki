@@ -39,7 +39,7 @@ Add the following text to `httpd.conf`:
     * select storage engine: `InnoDB` <s><code>MyISAM</code></s>.
     * select database character set: `Binary`.
 
-Add the line: `$wgCapitalLinks=false;` at the end of file `LocalSettings.php`.
+Add the line: `$wgCapitalLinks=false;` at the end of file `LocalSettings.php` in case of Wiktionary.
 
 
 ### Optimize LAMP ###
