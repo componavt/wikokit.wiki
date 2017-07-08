@@ -125,7 +125,7 @@ gvim$:sort u
 Analyze requests and try to find the most common and useless repetitive requests, then change Java source code in order to avoid such requests.
 
 # Previous step #
-  * [Load empty Wiktionary parsed database into MySQL](File wikt_parsed_empty_sql)
+  * [[File wikt_parsed_empty_sql]] ‒ Load empty Wiktionary parsed database into MySQL
 
 # Next step #
-  * [Convert the Wiktionary parsed database (MySQL) into SQLite file](SQLite)
+  * [[SQLite]] ‒ Convert the Wiktionary parsed database (MySQL) into SQLite file
