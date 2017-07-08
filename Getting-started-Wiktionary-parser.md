@@ -6,7 +6,7 @@ This guide helps you convert the database of Wiktionary into the machine-readabl
 
 A step-by-step guide to launching your Wiktionary parser:
   * Download the latest [Wiktionary dump](http://download.wikimedia.org/backup-index.html) (...-pages-articles.xml.bz2, ...-pagelinks.sql.gz and ...-categorylinks.sql.gz)
-  * [[Import Wiktionary database into local MySQL database]](MySQL import)
+  * [[MySQL import]] ‒ Import Wiktionary database into local MySQL database
   * [[File wikt_parsed_empty_sql]] ‒ Load empty Wiktionary parsed database into MySQL
   * [[Setup NetBeans for parsing]]
 
