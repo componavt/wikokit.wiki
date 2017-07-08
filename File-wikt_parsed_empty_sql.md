@@ -59,7 +59,7 @@ ADD INDEX `idx_software_key` ( `software_key` ( 3 ) );
   * [MySQLWorkbench](MySQL Workbench) - How to create empty SQL file for the Wiktionary parsed database.
 
 # Previous step #
-  * [Import Wiktionary database into local MySQL database](MySQL import)
+  * [[MySQL import]] ‒ Import Wiktionary database into local MySQL database
 
 # Next step #
-  * [Setup NetBeans environment for parsing, run parser](Setup NetBeans for parsing)
+  * [[Setup NetBeans for parsing]] ‒ Setup NetBeans environment for parsing, run parser
