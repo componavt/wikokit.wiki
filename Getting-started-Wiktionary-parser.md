@@ -8,7 +8,7 @@ A step-by-step guide to launching your Wiktionary parser:
   * Download the latest [Wiktionary dump](http://download.wikimedia.org/backup-index.html) (...-pages-articles.xml.bz2, ...-pagelinks.sql.gz and ...-categorylinks.sql.gz)
   * [[Import Wiktionary database into local MySQL database]](MySQL import)
   * [[Load empty Wiktionary parsed database into MySQL]](File wikt_parsed_empty_sql)
-  * [[Setup NetBeans environment for parsing]](Setup NetBeans for parsing)
+  * [[Setup NetBeans for parsing]]
 
 Optional:
   * [[MySQL Workbench]] - how to create the empty SQL-file for the Wiktionary parsed database
