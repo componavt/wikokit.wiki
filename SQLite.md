@@ -95,7 +95,7 @@ Check that you have the latest versions of the libs:
   * [Java MySQL to SQLite migration](http://componavt.livejournal.com/630.html)
 
 # Previous step #
-  * [Setup NetBeans environment for parsing](Setup NetBeans for parsing)
+  * [[Setup NetBeans for parsing]] ‒ Setup NetBeans environment for parsing
 
 # Next step #
-  * [JNLP and Java WebStart](JNLP and Java WebStart) How to create wiwordik-XX.jar and wiwordik-XX.jnlp files.
+  * [[JNLP and Java WebStart]] ‒ JNLP and Java WebStart. How to create wiwordik-XX.jar and wiwordik-XX.jnlp files.
