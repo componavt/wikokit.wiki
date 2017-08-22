@@ -2,7 +2,7 @@
 
 This guide helps to create, edit and load empty Wiktionary parsed database into MySQL (see /wikt_parser/doc).
 
-This step should be done before the parsing of the Wiktionary database (see [[Getting started with Wiktionary parser]]).
+This step should be done before the parsing of the Wiktionary database (see [[Getting started Wiktionary parser]]).
 
 # MySQL #
 
