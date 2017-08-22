@@ -55,11 +55,11 @@ CREATE TABLE test (id INT, INDEX(id));
 ALTER TABLE `relation` DROP INDEX `idx_software_key` ,
 ADD INDEX `idx_software_key` ( `software_key` ( 3 ) );
 
-# See also #
-  * [[MySQL Workbench]] ‒ How to create empty SQL file for the Wiktionary parsed database.
+# Next step #
+  * [[Setup NetBeans for parsing]] ‒ Setup NetBeans environment for parsing, run parser
 
 # Previous step #
   * [[MySQL import]] ‒ Import Wiktionary database into local MySQL database
 
-# Next step #
-  * [[Setup NetBeans for parsing]] ‒ Setup NetBeans environment for parsing, run parser
+# See also #
+  * [[MySQL Workbench]] ‒ How to create empty SQL file for the Wiktionary parsed database.
