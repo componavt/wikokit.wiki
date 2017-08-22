@@ -27,7 +27,7 @@ mysql$ SHOW GRANTS FOR javawiki;
 
 # Details #
 
-  * Edit `wikt_parsed_empty.mwb` file in [MySQL Workbench](MySQL Workbench), export it to `wikt_parsed_empty.sql`
+  * Edit `wikt_parsed_empty.mwb` file in [[MySQL Workbench]], export it to `wikt_parsed_empty.sql`
   * Make substitution in `wikt_parsed_empty.sql` in VIM by RE:
 ```
 %s/`mydb`\.//g
