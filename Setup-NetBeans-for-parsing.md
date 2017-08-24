@@ -65,7 +65,7 @@ wikt_parser/dist/lib/mysql-connector-java-5.1.25-bin.jar
 mysql$ DROP DATABASE enwikt20100824_parsed;
 mysql$ CREATE DATABASE enwikt20100824_parsed;
 mysql$ USE enwikt20100824_parsed
-mysql$ SOURCE D:\all\projects\java\synonyms\wikokit\wikt_parser\doc\wikt_parsed_empty.sql
+mysql$ SOURCE /data/all/projects/git/wikokit/wikt_parser/doc/wikt_parsed_empty.sql
 ```
 
 Read twice very attentively parameters of your MySQL config file (tune your server to make it as fast as possible):
