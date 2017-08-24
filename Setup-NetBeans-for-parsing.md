@@ -45,7 +45,7 @@ DEBUG_PAGES = false;
     * Main class: **`wikt.parser.Main`**
     * Arguments: **`en 0`**
     * VM options variant 1: `-Xms1212m -Xmx1212m -Xmn16m -XX:+DisableExplicitGC -verbose:gc`
-    * VM options variant 2: `-Xms1212m -Xmx1212m -Xmn16m -XX:+DisableExplicitGC  -XX:PermSize=256m`
+    * VM options variant 2: `-Xms1212m -Xmx1212m -Xmn16m -XX:+DisableExplicitGC`
   * Run main project (test that parser works without error).
 
 # Run parser #
