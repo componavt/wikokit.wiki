@@ -65,6 +65,8 @@ The error message is:
 
 ### Solution ###
 
+Install perl modult DBI via CPAN. Install [cpanminus](https://www.linode.com/docs/development/perl/manage-cpan-modules-with-cpan-minus/) in Ubuntu.
+
 Strip off the tags (Redirect and others) by using a perl script [`xml2sql\_helper.pl`](https://github.com/componavt/wikokit/blob/master/wikt_parser/doc/xml2sql_helper/xml2sql_helper.pl) with the following format:
 ```
 perl xml2sql_helper.pl in_file out_file
