@@ -168,7 +168,7 @@ I do not recommend "SOURCE pagelinks.sql;SOURCE categorylinks.sql;" for very big
 
 The result database is ready. It could be used as a source for the Wiktionary parser. Let's dump it into file (just in case) and compress it:
 ```
-mysqldump --opt -u root -p --compatible=ansi --default-character-set=binary enwikt20100824 > enwikt20100824.sql
+mysqldump --opt -u root -p --default-character-set=binary enwikt20100824 > enwikt20100824.sql
 ```
 
 select best archiver:
