@@ -13,6 +13,8 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
+[[image.py]] - get URLs of Wiktionary scaled images (thumbs) and write them to the local MySQL database. 
+
 ## Advanced setup
 
 [[MySQL Workbench]] - how to create the empty SQL-file for the Wiktionary parsed database
