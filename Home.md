@@ -7,11 +7,11 @@ This wiki is the main source of documentation for **developers** working with (o
 ## Setup
 ★[[Getting started Wiktionary parser]] - how to convert the database of Wiktionary into the machine-readable format (parsed Wiktionary)
 
+[[MySQL import]] - how to import Wiktionary database into local MySQL database. 
+
 ★[[File wikt_parsed_empty_sql]] - how to create, edit and load empty Wiktionary parsed database into MySQL (./wikt_parser/doc).
 
 [[Setup NetBeans for parsing]] - setup NetBeans environment for parsing, run parser.
-
-[[MySQL import]] - how to import Wiktionary database into local MySQL database. 
 
 [[image.py]] - get URLs of Wiktionary scaled images (thumbs) and write them to the local MySQL database. 
 
