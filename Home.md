@@ -13,7 +13,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 [[Setup NetBeans for parsing]] - setup NetBeans environment for parsing, run parser.
 
-[[image.py]] - get URLs of Wiktionary scaled images (thumbs) and write them to the local MySQL database. 
+[[Image.py]] - get URLs of Wiktionary scaled images (thumbs) and write them to the local MySQL database. 
 
 ## Advanced setup
 
