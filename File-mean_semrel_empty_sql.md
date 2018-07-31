@@ -214,4 +214,4 @@ The SQLite database was renamed to .mp3 file in order to avoid the file from bei
 
 
 # See also #
-  * [Load empty Wiktionary parsed database into MySQL](File wikt_parsed_empty_sql)
+  * [[File wikt_parsed_empty_sql]] - how to create, edit and load empty Wiktionary parsed database into MySQL (./wikt_parser/doc).
