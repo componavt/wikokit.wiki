@@ -1,7 +1,4 @@
-# Goal #
-
-To get URLs of Wiktionary scaled images (thumbs) via Mediwiki API and write them to the local MySQL database.
-
+**Image.py postprocessing** is a set of Python scripts which request URLs of Wiktionary scaled images (thumbs) via Mediwiki API and write them to the local MySQL database.
 
 # After parser work #
 
