@@ -18,3 +18,5 @@ mysql$ SELECT * FROM image, image_meaning WHERE image_meaning.image_id=image.id 
 ```
 
 This MySQL request will show that the fields 'url', 'width' and 'height' are NULL.
+
+It is need to fill them with data from Wikimedia Commons using known 'image.filename'.
