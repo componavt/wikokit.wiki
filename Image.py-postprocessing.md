@@ -17,3 +17,12 @@ mysql$ SELECT * FROM image, image_meaning WHERE image_meaning.image_id=image.id 
 This MySQL request will show that the fields 'url', 'width' and 'height' are NULL after the work of the parser.
 
 It is need to fill them with data from Wikimedia Commons using known 'image.filename'.
+
+# Postprocessing #
+
+Open the folder image.py, run Python file:
+```
+$cd /wikokit/media_commons/image.py/src
+
+python download_images_update_db.py
+```
