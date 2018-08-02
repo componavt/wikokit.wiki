@@ -14,6 +14,6 @@ mysql$ SET NAMES binary;
 mysql$ SELECT * FROM image, image_meaning WHERE image_meaning.image_id=image.id LIMIT 3 OFFSET 2097;
 ```
 
-This MySQL request will show that the fields 'url', 'width' and 'height' are NULL.
+This MySQL request will show that the fields 'url', 'width' and 'height' are NULL after the work of the parser.
 
 It is need to fill them with data from Wikimedia Commons using known 'image.filename'.
