@@ -18,6 +18,18 @@ This MySQL request will show that the fields 'url', 'width' and 'height' are NUL
 
 It is need to fill them with data from Wikimedia Commons using known 'image.filename'.
 
+# Thumb image width parameter #
+
+Open the configuration file ```configus.py''', edit the parameter ```THUMBWIDTH''':
+```
+$cd /wikokit/media_commons/image.py/src
+
+vim configus.py
+```
+
+Default width is 220 pixels.
+
+
 # Postprocessing #
 
 Open the folder image.py, run Python file:
