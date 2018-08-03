@@ -5,9 +5,11 @@
 [API:Imageinfo](https://www.mediawiki.org/wiki/API:Imageinfo) ‒ gets image information for any titles in the image namespace.
 
 For example, get default image information for `File:Jeanne Labourbe 1977.jpg` from Commons. 
-* [api.php?action=query&titles=File:Jeanne Labourbe 1977.jpg&prop=imageinfo&iiprop=url&iiurlwidth=220](https://commons.wikimedia.org/w/api.php?action=query&titles=File:Jeanne%20Labourbe%201977.jpg&prop=imageinfo&iiprop=url&iiurlwidth=220) 
+* [api.php?action=query&titles=File:Jeanne Labourbe 1977.jpg&prop=imageinfo&iiprop=url&iiurlwidth=220](https://commons.wikimedia.org/w/api.php?action=query&titles=File:Jeanne%20Labourbe%201977.jpg&prop=imageinfo&iiprop=url&iiurlwidth=220) /[try in ApiSandbox](https://commons.wikimedia.org/wiki/Special:ApiSandbox#action=query&format=json&prop=imageinfo&iiprop=timestamp%7Cuser%7Curl&iiurlwidth=220)/
 
-/[try in ApiSandbox](https://commons.wikimedia.org/wiki/Special:ApiSandbox#action=query&format=json&prop=imageinfo&iiprop=timestamp%7Cuser%7Curl&iiurlwidth=220)/
+Given the parameters: `title` and `thumbwidth`.
+
+Values of two parameters should be extracted from image information: `thumburl` and `thumbheight`.
 
 # After parser work #
 
