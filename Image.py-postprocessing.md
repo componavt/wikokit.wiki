@@ -7,7 +7,7 @@
 For example, get default image information for `File:Jeanne Labourbe 1977.jpg` from Commons. 
 * [api.php?action=query&titles=File:Jeanne Labourbe 1977.jpg&prop=imageinfo&iiprop=url&iiurlwidth=220](https://commons.wikimedia.org/w/api.php?action=query&titles=File:Jeanne%20Labourbe%201977.jpg&prop=imageinfo&iiprop=url&iiurlwidth=220) /[try in ApiSandbox](https://commons.wikimedia.org/wiki/Special:ApiSandbox#action=query&format=json&prop=imageinfo&iiprop=timestamp%7Cuser%7Curl&iiurlwidth=220)/
 
-Given the parameters: `title` and `thumbwidth`.
+Given parameters: `title` and `thumbwidth`. The `title` of an image was extracted from Wiktionary and stored to the table `image`. 
 
 Values of two parameters should be extracted from image information: `thumburl` and `thumbheight`.
 
