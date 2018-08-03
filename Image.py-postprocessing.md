@@ -1,5 +1,10 @@
 **Image.py postprocessing** is a set of Python scripts which request URLs of Wiktionary scaled images (thumbs) via Mediwiki API and write them to the local MySQL database.
 
+# Prolog or Links and ideas #
+
+API:Imageinfo
+
+
 # After parser work #
 
 In the previous step the Wiktionary parsed database has created (see [[Setup NetBeans for parsing]]).
@@ -26,9 +31,7 @@ $cd /wikokit/media_commons/image.py/src
 
 vim configus.py
 ```
-
 Default width is 220 pixels.
-
 
 # Postprocessing #
 
