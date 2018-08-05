@@ -31,7 +31,7 @@ It is need to fill them with data from Wikimedia Commons using known 'image.file
 
 # Thumb image width parameter #
 
-Open the configuration file `configus.py', edit the parameter `THUMBWIDTH':
+Open the configuration file `configus.py`, edit the parameter `THUMBWIDTH`:
 ```
 $cd /wikokit/media_commons/image.py/src
 
