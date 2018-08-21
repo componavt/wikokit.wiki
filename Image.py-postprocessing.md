@@ -47,3 +47,8 @@ $cd /wikokit/media_commons/image.py/src
 
 python download_images_update_db.py
 ```
+
+During the postprocessing you can calculate the number of images with filled property `url` via this request:
+```
+mysql> SELECT COUNT(*) FROM image, image_meaning WHERE image_meaning.image_id=image.id AND url IS NOT NULL;
+```
