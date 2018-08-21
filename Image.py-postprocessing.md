@@ -1,4 +1,4 @@
-**Image.py postprocessing** is a set of Python scripts which request URLs of Wiktionary scaled images (thumbs) via Mediwiki API and write them to the local MySQL database. Links (URLs) point to Wikimedia site.
+**Image.py postprocessing** is a set of Python scripts which request URLs of Wiktionary scaled images (thumbs) via Mediwiki API and write them to the local MySQL database. Links (URLs) point to Wikimedia Commons site.
 
 # Prolog or Links and ideas #
 
