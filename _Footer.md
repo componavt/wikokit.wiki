@@ -1,1 +1,0 @@
-fa d ad  zxc zx adg adg ad ad ad
