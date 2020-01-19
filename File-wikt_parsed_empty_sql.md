@@ -55,6 +55,12 @@ CREATE TABLE test (id INT, INDEX(id));
 ALTER TABLE `relation` DROP INDEX `idx_software_key` ,
 ADD INDEX `idx_software_key` ( `software_key` ( 3 ) );
 
+## TODO ##
+
+Table `image`. Field `filename`, index `UNIQUE`, to constrain the length: 255.
+
+Table `label`. Field `short_name`, index `INDEX`, to constrain the length: 255.
+
 # Next step #
   * [[Setup NetBeans for parsing]] ‒ Setup NetBeans environment for parsing, run parser
 
