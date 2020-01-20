@@ -49,8 +49,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ### Links
 
-[Wikimedia Downloads: Database tables as sql.gz ...](http://wikimedia.crc.nd.edu/other/)
-
+  * New Wiktionary parsed databases from [this page](http://whinger.krc.karelia.ru/soft/wikokit/index.html).
 
 ## [magnetowordik](https://market.android.com/details?id=wordik.magneto)
 
