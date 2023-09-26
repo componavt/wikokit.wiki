@@ -5,7 +5,7 @@ How to import Wiktionary database into local MySQL database.
 # MediaWiki #
 
 Read WAMP & LAMP how to install Apache, PHP and MySQL tutorials: Windows ([superuser](http://superuser.com/questions/748117/how-to-manually-install-apache-php-and-mysql-on-windows),
-[in Russian](http://www.softtime.ru/article/index.php?id_article=95)), Ubuntu ([one page](http://howtoubuntu.org/how-to-install-lamp-on-ubuntu)).
+[in Russian](http://www.softtime.ru/article/index.php?id_article=95)), Ubuntu ([one page](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04)).
 
 Download [MediaWiki](http://www.mediawiki.org/wiki/MediaWiki). Unzip it, e.g. to:
 ```
