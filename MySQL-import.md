@@ -13,7 +13,7 @@ D:\all\inetpub\mediawiki-1.16.0.enwikt.20100824
 ```
 Ubuntu: [Setting up virtual host](http://askubuntu.com/questions/128658/setting-up-virtual-host).
 
-Windows: Open file `httpd.conf`
+Windows: Open file `httpd.conf` (Ubuntu: open file `/etc/apache2/apache2.conf)
 ```
 gvim "C:\w\Apache Software Foundation\Apache2.2\conf\httpd.conf" 
 ```
