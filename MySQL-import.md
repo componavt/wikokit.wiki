@@ -50,6 +50,13 @@ Add the line: `$wgCapitalLinks=false;` at the end of file `LocalSettings.php` in
 sudo apt-get install mysqltuner
 ```
 
+# Add root's MySQL password #
+Open MySQL command-line and run commands:
+```
+mysql>ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD('root-password');
+mysql>FLUSH PRIVILEGES;
+```
+
 # Xml2sql #
 Fast upload dump file (e.g. `enwiktionary-20100824-pages-articles.xml`) to MySQL.
 
