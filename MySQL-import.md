@@ -50,7 +50,7 @@ Add the line: `$wgCapitalLinks=false;` at the end of file `LocalSettings.php` in
 sudo apt-get install mysqltuner
 ```
 
-# Add root's MySQL password #
+### Add root's MySQL password ###
 Open MySQL command-line and run commands:
 ```
 mysql>ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD('root-password');
