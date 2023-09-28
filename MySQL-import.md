@@ -103,10 +103,7 @@ Note: The lines with "SOURCE" might not work. The database needs to be initializ
 
 ### page.sql ###
 
-If you got the error: `Column count doesn't match value count at row 1` in INSERT, then
-
-in order to specify explicitly fields to be imported from the table `page`,
-replace all lines (open `page.sql` in a text editor):
+If you got the error: `Column count doesn't match value count at row 1` in INSERT, then in order to specify explicitly fields to be imported from the table `page`, replace all lines (open `page.sql` in a text editor):
 ```
 INSERT INTO `page`
 ```
