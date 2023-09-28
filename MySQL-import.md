@@ -144,32 +144,21 @@ INSERT INTO `revision`
 
 by
 ```
-INSERT INTO `revision` (rev_id, rev_page, rev_text_id, rev_comment, rev_user, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)
+2020> INSERT INTO `revision` (rev_id, rev_page, rev_text_id, rev_comment, rev_user, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)
+2023> INSERT INTO `revision` (rev_id, rev_page, rev_comment_id, rev_comment, rev_actor, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)
 ```
 
 use **sed** for this replacement:
 ```
-2020> sed -i 's/INSERT INTO `revision`/INSERT INTO `revision` (rev_id, rev_page, rev_text_id, rev_comment, rev_user, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)/g' revision.sql
-2023> sed -i 's/INSERT INTO `revision`/INSERT INTO `revision` (rev_id, rev_page, rev_comment_id, rev_comment, rev_actor, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)/g' revision.sql
+sed -i 's/INSERT INTO `revision`/INSERT INTO `revision` (rev_id, rev_page, rev_comment_id, rev_comment, rev_actor, rev_user_text, rev_timestamp, rev_minor_edit, rev_deleted)/g' revision.sql
 ```
 
-
-#### old ####
-If there are the errors (due to `SOURCE revision.sql`):
-  * _"ERROR 1136 (21S01): Column count doesn't match value count at row 1"_,
-  * _"ERROR 1406 (22001): Data too long for column 'rev\_comment'_,
-then try the following commands (see [MediaWiki/Talk:Revision\_table](http://www.mediawiki.org/wiki/Talk:Revision_table#Problem%20with%20import%20wiki%20to%20MySQL)):
-
-remove three fields (rev\_len, rev\_parent\_id, rev\_sha1), change rev\_comment from TINYBLOB to BLOB, load by _SOURCE_, and return (add) three fields back:
+Let's add fields `rev_comment` and `rev_user_text` to the table `revision`. Since these fields are presented in the dump ruwikt, but they are absent in Mediawiki database table `revision`,
 ```
-mysql$ ALTER TABLE revision DROP COLUMN rev_len, DROP COLUMN rev_parent_id, DROP COLUMN rev_sha1; 
-mysql$ ALTER TABLE revision CHANGE COLUMN `rev_comment` `rev_comment` BLOB NOT NULL;
+mysql$ ALTER TABLE revision ADD rev_comment blob after rev_comment_id;
+mysql$ ALTER TABLE revision ADD rev_user_text varbinary(255) after rev_actor;
 mysql$ SOURCE /temp/revision.sql
 
-// restore back to square one
-mysql$ ALTER TABLE revision ADD COLUMN rev_len INT(10) UNSIGNED DEFAULT NULL AFTER rev_deleted, ADD COLUMN rev_parent_id INT(10) UNSIGNED DEFAULT NULL AFTER rev_len;
-mysql$ ALTER TABLE revision ADD COLUMN rev_sha1 VARBINARY(32) NULL AFTER rev_deleted;
-```
 
 ### pagelinks and categorylinks ###
 
