@@ -155,7 +155,7 @@ Let's add fields `rev_comment` and `rev_user_text` to the table `revision`. Sinc
 mysql$ ALTER TABLE revision ADD rev_comment blob after rev_comment_id;
 mysql$ ALTER TABLE revision ADD rev_user_text varbinary(255) after rev_actor;
 mysql$ SOURCE /temp/revision.sql
-
+```
 
 ### pagelinks and categorylinks ###
 
