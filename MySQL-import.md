@@ -116,15 +116,17 @@ by
 INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_counter, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len) 
 ```
 
-use **sed** for this replacement:
+or use **sed** for this replacement:
 ```
 sed -i 's/INSERT INTO `page`/INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_links_updated, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len)/g' page.sql
 ```
 
-Outdated field `page_counter` of the table `page` should be added temporarily, then deleted:
+Fields `page_restrictions` and `page_counter` (outdated) of the table `page` should be added temporarily, then deleted:
 ```
+mysql$ ALTER TABLE page ADD page_restrictions varbinary(255) after page_title;
 mysql$ ALTER TABLE page ADD page_counter bigint(20) unsigned after page_restrictions;
 mysql$ SOURCE /temp/page.sql
+mysql$ ALTER TABLE page DROP COLUMN page_restrictions;
 mysql$ ALTER TABLE page DROP COLUMN page_counter;
 ```
 
