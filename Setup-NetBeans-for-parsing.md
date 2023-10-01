@@ -17,10 +17,10 @@ Download latest "Platform Independent" [Connector/J](https://dev.mysql.com/downl
 
 Save it to "common_wiki_jdbc" project:
 ```
-wikokit/common_wiki_jdbc/lib/mysql-connector-java-5.1.XX-bin.jar
+wikokit/common_wiki_jdbc/lib/mysql-connector-j-8.1.0.jar # or later version
 ```
 
-Update files with _mysql-connector-java-5.1.XX-bin.jar_:
+Update files with _mysql-connector-j-8.1.0.jar_:
   * wikokit/common_wiki_jdbc/nbproject/project.properties
   * wikokit/wikt_parser/nbproject/project.properties
 
@@ -60,7 +60,7 @@ wikt_parser/run_wikt_parser.bat
 wikt_parser/dist/wikt_parser.jar
 wikt_parser/dist/lib/common_wiki.jar
 wikt_parser/dist/lib/common_wiki_jdbc.jar
-wikt_parser/dist/lib/mysql-connector-java-5.1.25-bin.jar
+wikt_parser/dist/lib/mysql-connector-j-8.1.0.jar
 
 mysql$ DROP DATABASE enwikt20100824_parsed;
 mysql$ CREATE DATABASE enwikt20100824_parsed;
