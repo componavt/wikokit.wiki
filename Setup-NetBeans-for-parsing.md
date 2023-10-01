@@ -13,7 +13,7 @@ public final static String ENWIKT_PARSED_DB = "enwikt20100824_parsed?useUnicode=
 
 # mysql-connector-java #
 
-Download latest [Connector/J](https://dev.mysql.com/downloads/connector/j/).
+Download latest "Platform Independent" [Connector/J](https://dev.mysql.com/downloads/connector/j/).
 
 Save it to "common_wiki_jdbc" project:
 ```
