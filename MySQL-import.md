@@ -115,7 +115,7 @@ INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page
 
 or use **sed** for this replacement:
 ```
-sed -i 's/INSERT INTO `page`/INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_links_updated, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len)/g' page.sql
+sed -i 's/INSERT INTO `page`/INSERT INTO `page` (page_id, page_namespace, page_title, page_restrictions, page_counter, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len)/g' page.sql
 ```
 
 Fields `page_restrictions` and `page_counter` (outdated) of the table `page` should be added temporarily, then deleted:
